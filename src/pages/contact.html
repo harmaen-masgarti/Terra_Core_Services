@@ -1,0 +1,152 @@
+<!--meta
+{
+  "nav": "contact",
+  "title": "Contact Us | Terra Core Technical Services",
+  "description": "Contact Terra Core Technical Services in Dubai, UAE. Call, WhatsApp, email or send an enquiry for MEP testing, HVAC commissioning and thermography quotes."
+}
+-->
+    <section class="page-hero">
+      <div class="page-hero-media">
+        <img src="assets/img/hero-1920.webp" srcset="assets/img/hero-960.webp 960w, assets/img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Sheikh Zayed Road, Dubai — Trade Centre First area" fetchpriority="high">
+      </div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1>Contact Our Engineering Team</h1>
+        <p>{{responseTime}}. Call, message us on WhatsApp or send your project scope below for a fast quotation.</p>
+        <div class="btn-row">
+          <a class="btn btn-light" href="{{telLink}}"><svg class="ic"><use href="#i-phone"/></svg>Call {{phoneDisplay}}</a>
+          <a class="btn btn-wa" href="{{waLink}}" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>WhatsApp us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="enquiry">
+      <div class="container">
+        <div class="enquiry-grid">
+          <div class="form-card" data-reveal="left">
+            <p class="eyebrow">Enquiry Form</p>
+            <h2>Request a quote or site visit</h2>
+            <p class="lead">Share your service requirement, site location and target timeline. Your message goes straight to our team.</p>
+
+            <form class="enquiry-form" action="contact.php" method="post" novalidate>
+              <div class="hp" aria-hidden="true">
+                <label for="c-website">Company website</label>
+                <input id="c-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="c-name">Full name <span class="req">*</span></label>
+                  <input id="c-name" name="name" type="text" required autocomplete="name" placeholder="Your full name">
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="c-phone">Phone / WhatsApp <span class="req">*</span></label>
+                  <input id="c-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+971 50 000 0000">
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="c-email">Email address</label>
+                  <input id="c-email" name="email" type="email" autocomplete="email" placeholder="name@company.com">
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="c-location">Project location / Emirate</label>
+                  <input id="c-location" name="location" type="text" placeholder="e.g. Mall of the Emirates, Dubai">
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field field-full">
+                  <label for="c-service">Service needed</label>
+                  <select id="c-service" name="service">
+                    <option value="">Select a service</option>
+                    <option>Electrical Testing &amp; Commissioning</option>
+                    <option>HVAC Testing &amp; Commissioning</option>
+                    <option>Validation &amp; Performance Surveys</option>
+                    <option>Thermography Inspection</option>
+                    <option>Portable Appliances Testing &amp; Inspection</option>
+                    <option>Sound Level Test</option>
+                    <option>HVAC Validation &amp; Inspection</option>
+                    <option>MEP Audit &amp; Validation Conditions Verification</option>
+                    <option>General / Multiple Services</option>
+                  </select>
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="field field-full">
+                  <label for="c-message">Project details <span class="req">*</span></label>
+                  <textarea id="c-message" name="message" required placeholder="Describe your scope, approximate area or number of DBs/diffusers, and preferred inspection date..."></textarea>
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+              <div class="form-foot">
+                <p class="form-note">Fields marked <span class="req">*</span> are required</p>
+                <button class="btn btn-primary" type="submit">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span>Send enquiry</span>
+                  <svg class="ic ic-arrow"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="map-card" data-reveal="right">
+            <div class="map-meta">
+              <p class="eyebrow">Reach Us Directly</p>
+              <h2>Dubai Main Office</h2>
+              <ul class="contact-list">
+                <li>
+                  <div class="ci-icon"><svg class="ic"><use href="#i-pin"/></svg></div>
+                  <div>
+                    <span class="ci-label">Office Address</span>
+                    <a href="{{mapLink}}" target="_blank" rel="noopener">{{addressLine1}}, {{addressLine2}}, {{addressCity}}</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="ci-icon"><svg class="ic"><use href="#i-phone"/></svg></div>
+                  <div>
+                    <span class="ci-label">Phone</span>
+                    <a href="{{telLink}}">{{phoneDisplay}}</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="ci-icon"><svg class="ic"><use href="#i-whatsapp"/></svg></div>
+                  <div>
+                    <span class="ci-label">WhatsApp</span>
+                    <a href="{{waLink}}" target="_blank" rel="noopener">Start a WhatsApp enquiry</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="ci-icon"><svg class="ic"><use href="#i-mail"/></svg></div>
+                  <div>
+                    <span class="ci-label">Email</span>
+                    <a href="{{mailLink}}">{{email}}</a><br>
+                    <a href="{{mailLink2}}">{{emailSecondary}}</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="ci-icon"><svg class="ic"><use href="#i-clock"/></svg></div>
+                  <div>
+                    <span class="ci-label">Response</span>
+                    <span class="ci-value">{{responseTime}} &middot; UAE-wide site coverage</span>
+                  </div>
+                </li>
+                {{hoursHtml}}
+              </ul>
+              <div class="btn-row">
+                <a class="btn btn-primary btn-sm" href="{{waLink}}" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>WhatsApp now</a>
+                <a class="btn btn-outline btn-sm" href="{{mapLink}}" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Open in Maps</a>
+              </div>
+            </div>
+            <div class="map-frame">
+              <div class="map-fallback">
+                <p><strong>{{addressLine1}}</strong><br>{{addressLine2}}, {{addressCity}}</p>
+              </div>
+              <iframe title="Google Map — {{addressLine1}}, {{addressLine2}}, Dubai" src="{{mapEmbed}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

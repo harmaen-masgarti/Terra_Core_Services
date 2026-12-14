@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-AE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description}}">
+  <link rel="canonical" href="{{page.canonical}}">
+  <meta name="theme-color" content="#00305e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{brandFull}}">
+  <meta property="og:title" content="{{page.title}}">
+  <meta property="og:description" content="{{page.description}}">
+  <meta property="og:url" content="{{page.canonical}}">
+  <meta property="og:image" content="{{siteUrl}}/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "{{brandFull}}",
+    "description": "Independent MEP testing and commissioning: electrical, HVAC and thermal testing, validation and inspection services in the UAE.",
+    "url": "{{siteUrl}}",
+    "logo": "{{siteUrl}}/assets/img/logo-terra-core.png",
+    "telephone": "{{phoneE164}}",
+    "email": "{{email}}",
+    "areaServed": "United Arab Emirates",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{{addressLine1}}, {{addressLine2}}",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    }
+  }
+  </script>
+</head>
+<body class="page-{{page.nav}}">
+  <a class="skip-link" href="#main">Skip to content</a>
+<!--HEADER-->
+  <main id="main" tabindex="-1">
+<!--CONTENT-->
+  </main>
+<!--FOOTER-->
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  {{page.scripts}}
+</body>
+</html>

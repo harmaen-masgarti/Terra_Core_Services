@@ -1,0 +1,75 @@
+  <section class="pre-footer" aria-label="Quick contact">
+    <div class="container pre-footer-inner">
+      <div>
+        <p class="eyebrow eyebrow-light">Talk to an engineer</p>
+        <p class="pre-footer-title">Need testing, commissioning or an inspection? We're one tap away.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-light" href="{{telLink}}"><svg class="ic"><use href="#i-phone"/></svg>Call now</a>
+        <a class="btn btn-wa" href="{{waLink}}" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>WhatsApp us</a>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="{{brandFull}} — home"><img src="assets/img/logo-terra-core-160.webp" srcset="assets/img/logo-terra-core-160.webp 1x, assets/img/logo-terra-core-320.webp 2x" width="212" height="160" alt="{{brandFull}} logo" loading="lazy"></a>
+        <p>Specialist MEP testing &amp; commissioning across the UAE: electrical, HVAC and thermal systems tested, balanced and verified to international standards.</p>
+        <div class="social-row">
+          {{socialHtml}}
+          <a class="social-btn" href="{{waLink}}" target="_blank" rel="noopener" aria-label="WhatsApp {{brand}}"><svg viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></a>
+          <a class="social-btn" href="{{telLink}}" aria-label="Call {{brand}}"><svg viewBox="0 0 24 24" class="stroke"><use href="#i-phone"/></svg></a>
+          <a class="social-btn" href="{{mailLink}}" aria-label="Email {{brand}}"><svg viewBox="0 0 24 24" class="stroke"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects / Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#enquiry">Request a quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul>
+          <li><a href="services.html#electrical">Electrical Testing &amp; Commissioning</a></li>
+          <li><a href="services.html#hvac-commissioning">HVAC Testing &amp; Commissioning</a></li>
+          <li><a href="services.html#performance-surveys">Validation &amp; Performance Surveys</a></li>
+          <li><a href="services.html#thermography">Thermography Inspection</a></li>
+          <li><a href="services.html#pat">Portable Appliances Testing</a></li>
+          <li><a href="services.html#sound-level">Sound Level Test</a></li>
+          <li><a href="services.html#hvac-validation">HVAC Validation &amp; Inspection</a></li>
+          <li><a href="services.html#mep-audit">MEP Audit &amp; Verification</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul class="footer-contact">
+          <li><svg class="ic"><use href="#i-pin"/></svg><a href="{{mapLink}}" target="_blank" rel="noopener">{{addressLine1}},<br>{{addressLine2}},<br>{{addressCity}}</a></li>
+          <li><svg class="ic"><use href="#i-phone"/></svg><a href="{{telLink}}">{{phoneDisplay}}</a></li>
+          <li><svg class="ic"><use href="#i-mail"/></svg><span><a href="{{mailLink}}">{{email}}</a><br><a href="{{mailLink2}}">{{emailSecondary}}</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; {{year}} {{brandFull}}. All rights reserved.</p>
+      <p class="footer-certs">ISO 9001:2015 &middot; ISO 14001:2015 &middot; ISO 45001:2018 &middot; BSRIA Member</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" role="navigation" aria-label="Quick contact">
+    <a href="{{telLink}}"><svg class="ic"><use href="#i-phone"/></svg>Call</a>
+    <a href="{{waLink}}" target="_blank" rel="noopener" class="mobile-cta-wa"><svg class="ic"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+  </div>
+  <button class="to-top" type="button" aria-label="Back to top"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lb-close" type="button" aria-label="Close preview"><svg class="ic"><use href="#i-close"/></svg></button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous image"><svg class="ic"><use href="#i-arrow"/></svg></button>
+    <figure class="lb-figure"><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-nav lb-next" type="button" aria-label="Next image"><svg class="ic"><use href="#i-arrow"/></svg></button>
+  </div>

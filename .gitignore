@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local deployment metadata & secrets
+.vercel/
+**/.vercel/
+dist/.gitignore
+.env
+.env.*
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+  "name": "terra-core-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Terra Core Technical Services — company website (static, zero-dependency build)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "start": "node build.mjs && node serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
