@@ -1,5 +1,7 @@
 # Terra Core Technical Services — Company Website
 
+**Live Preview:** https://terra-core-technical-services.vercel.app
+
 Complete, responsive, static company website built strictly around the official **Terra Core Technical Services** logo colour palette (deep navy `#00305E` / `#014B88` and brushed metallic steel `#787A80` / `#C0C2C6` on white `#FFFFFF`).
 
 ## Project Structure
