@@ -12,7 +12,7 @@
   const onScroll = () => {
     const y = window.scrollY || window.pageYOffset;
     if (header) header.classList.toggle('is-scrolled', y > 24);
-    if (toTop) toTop.classList.toggle('is-visible', y > 420);
+    if (toTop) toTop.classList.toggle('is-visible', y > 900);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();

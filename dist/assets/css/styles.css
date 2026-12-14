@@ -209,7 +209,7 @@ symbol#i-whatsapp path { fill: currentColor; stroke: none; }
 .hero-media { position: absolute; inset: 0; z-index: -2; }
 .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 60% center; transform: scale(1.08); animation: heroZoom 14s var(--ease) forwards; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(1,20,39,.94) 0%, rgba(0,36,72,.86) 38%, rgba(0,48,94,.45) 70%, rgba(1,20,39,.25) 100%), linear-gradient(0deg, rgba(1,20,39,.75) 0%, transparent 35%); }
-.hero-inner { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 3rem; align-items: center; padding-block: 4.5rem 9.5rem; }
+.hero-inner { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 3rem; align-items: center; padding-block: 4.5rem 7rem; }
 .hero .eyebrow { color: var(--steel-300); }
 .hero .eyebrow::before { background: linear-gradient(90deg, #fff 0 50%, var(--steel-400) 50%); }
 .hero h1 { color: #fff; font-size: var(--fs-hero); font-weight: 800; line-height: 1.05; letter-spacing: -.025em; margin-bottom: 1.4rem; max-width: 14ch; }
@@ -231,15 +231,16 @@ symbol#i-whatsapp path { fill: currentColor; stroke: none; }
 .hero-emblem .readout span { display: block; margin-top: .5rem; font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--steel-300); font-family: var(--font-head); font-weight: 600; }
 .js .hero-emblem .ring { stroke-dasharray: 1 1; }
 .hero-emblem .rotor { transform-origin: 200px 200px; animation: spin 40s linear infinite; }
-.scroll-cue { position: absolute; left: 50%; bottom: 4.6rem; transform: translateX(-50%); display: grid; justify-items: center; gap: .35rem; font-size: .68rem; letter-spacing: .25em; text-transform: uppercase; color: var(--steel-300); font-family: var(--font-head); }
+.scroll-cue { position: absolute; left: 50%; bottom: 1.4rem; transform: translateX(-50%); display: grid; justify-items: center; gap: .35rem; font-size: .68rem; letter-spacing: .25em; text-transform: uppercase; color: var(--steel-300); font-family: var(--font-head); }
 .scroll-cue::after { content: ""; width: 1px; height: 26px; background: linear-gradient(var(--steel-300), transparent); animation: cue 2s var(--ease) infinite; }
 
 /* Hero entrance */
 .js .hero [data-hero] { opacity: 0; transform: translateY(26px); animation: rise .9s var(--ease) forwards; animation-delay: calc(var(--d, 0) * 110ms + 150ms); }
 
 /* ---------- Stats band ---------- */
-.stats { position: relative; z-index: 2; margin-top: -4.2rem; }
-.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); background: #fff; box-shadow: var(--shadow-lg); border-top: 4px solid transparent; border-image: var(--split) 1; }
+.stats { position: relative; background: var(--steel-50); border-bottom: 1px solid var(--steel-100); padding-block: clamp(1.75rem, 3.5vw, 2.75rem); }
+.stats-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+.stats-grid::before { content: ""; position: absolute; top: -1px; left: -1px; right: -1px; height: 4px; background: var(--split); }
 .stat { padding: 2rem 1.6rem; display: flex; gap: 1rem; align-items: center; border-right: 1px solid var(--steel-100); }
 .stat:last-child { border-right: 0; }
 .stat-icon { width: 54px; height: 54px; flex: none; display: grid; place-items: center; background: var(--navy-50); color: var(--navy-600); clip-path: var(--chamfer-sm); }
@@ -622,10 +623,9 @@ symbol#i-whatsapp path { fill: currentColor; stroke: none; }
   .site-header.is-scrolled .brand img { height: 48px; }
   .site-header.is-scrolled .mobile-menu { max-height: calc(100vh - 64px - 58px); max-height: calc(100dvh - 64px - 58px); }
   .jump-bar { top: 64px; }
-  .hero-inner { grid-template-columns: 1fr; padding-block: 3.2rem 5.5rem; }
+  .hero-inner { grid-template-columns: 1fr; padding-block: 3rem 3.5rem; }
   .hero-emblem { display: none; }
   .scroll-cue { display: none; }
-  .stats { margin-top: -2.8rem; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .stat:nth-child(2) { border-right: 0; }
   .stat:nth-child(-n+2) { border-bottom: 1px solid var(--steel-100); }
@@ -647,7 +647,7 @@ symbol#i-whatsapp path { fill: currentColor; stroke: none; }
   .mobile-cta a + a { background: var(--navy-500); }
   .mobile-cta a:active { opacity: .85; }
   body { padding-bottom: 58px; }
-  .to-top { bottom: calc(58px + 1rem + env(safe-area-inset-bottom)); right: 1rem; width: 46px; height: 46px; }
+  .to-top { bottom: calc(58px + .75rem + env(safe-area-inset-bottom)); right: .85rem; width: 42px; height: 42px; }
 }
 @media (max-width: 640px) {
   .services-grid, .strengths, .values-grid, .cred-grid, .process, .project-grid { grid-template-columns: 1fr; }
